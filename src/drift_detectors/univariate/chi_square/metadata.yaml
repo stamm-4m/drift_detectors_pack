@@ -20,6 +20,8 @@ parameters:
     description: "Drift threshold on the distance/divergence score."
   bins:
     description: "Number of histogram bins (histogram-based metrics)."
+  epsilon:
+    description: "Lower bound for the bin probabilities, so that empty bins do not cause division by zero or log(0)."
 
 output:
   description: >

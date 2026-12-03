@@ -19,7 +19,7 @@ parameters:
   threshold:
     description: "Drift threshold on the distance/divergence score."
   bins:
-    description: "Number of histogram bins (histogram-based metrics)."
+    description: "Not used by this detector, which works on the raw samples; kept for a common interface."
 
 output:
   description: >

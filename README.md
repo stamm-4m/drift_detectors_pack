@@ -175,7 +175,10 @@ the catalogue without special-casing.
 ## Install
 
 ```bash
-# from GitHub (the package is not on PyPI)
+# from PyPI (the import name is drift_detectors)
+pip install drift_detectors_pack
+
+# or the latest version from GitHub
 pip install git+https://github.com/stamm-4m/drift_detectors_pack.git
 
 # from source, editable

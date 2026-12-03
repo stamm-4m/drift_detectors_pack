@@ -13,7 +13,7 @@ try:
 except ImportError as exc:  # pragma: no cover
     raise ImportError(
         "pandas is required for the IndPenSim benchmark utilities. "
-        'Install it with: pip install "stamm-drift-detectors[benchmark]"'
+        'Install it with: pip install "drift_detectors_pack[benchmark]"'
     ) from exc
 
 from benchmarks.runner import BenchmarkCase

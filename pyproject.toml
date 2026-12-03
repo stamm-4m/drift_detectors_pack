@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "stamm-drift-detectors"
+name = "drift_detectors_pack"
 version = "0.5.3"
 description = "Open-source drift detection toolkit for univariate and multivariate data, with batch and streaming detectors. Designed for low-resource MLOps deployments and reproducible scientific research."
 readme = "README.md"
@@ -14,7 +14,7 @@ authors = [
     { name = "Santiago Aristizabal Morales" },
     { name = "Fayza Daboussi" },
     { name = "Matthew Crowther", email = "nmc215@ncl.ac.uk" },
-    { name = "Brett Metcalfe",   email = "brett.metcalfe@hotmail.co.uk" },
+    { name = "Brett Metcalfe",   email = "brett.metcalfe@wur.nl" },
     { name = "Jasper Koehorst",  email = "jasper.koehorst@wur.nl" },
     { name = "David Camilo Corrales", email = "David-Camilo.Corrales-Munoz@inrae.fr" },
     { name = "Carlos Alberto Suarez Muñoz", email = "csuarez@gmail.com" },
